@@ -16,6 +16,7 @@ The following software is required:
 * [Tigar 2](https://github.com/nariai/tigar2)
 
 
+This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)).
 
 
 
