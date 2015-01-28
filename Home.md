@@ -14,6 +14,7 @@ The following software is required:
 * [RSEM](http://deweylab.biostat.wisc.edu/rsem/) (version 1.2.15 or higher)
 * [eXpress](http://bio.math.berkeley.edu/eXpress/overview.html) (version 1.5.1 or higher)
 * [Tigar 2](https://github.com/nariai/tigar2)
+* [Sailfish](http://www.cs.cmu.edu/~ckingsf/software/sailfish/) (version 0.6.3 or higher)
 
 
 This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the README file. The main jobscript is written in the commented file `commands.sh`.
