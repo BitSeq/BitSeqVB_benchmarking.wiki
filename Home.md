@@ -17,7 +17,7 @@ The following software is required:
 * [Sailfish](http://www.cs.cmu.edu/~ckingsf/software/sailfish/) (version 0.6.3 or higher)
 
 
-The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the README file. The main jobscript is written in the commented file `commands.sh`. 
+The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the `simulationScripts/README` file. The main jobscript is written in the commented file `commands.sh`. 
 
 ### Warning: big data files will be generated
 This downstream analysis was processed using the linux operating system on the High Performance Computing cluster (CSF) at the University of Manchester. The user has to make sure that at least 2.5T of free disk space is available. 
