@@ -20,7 +20,7 @@ The following software is required:
 The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the README file. The main jobscript is written in the commented file `commands.sh`. 
 
 ### Note
-This downstream analysis was processed using the linux operating system on the High Performance Computing cluster (CSF) at the University of Manchester. The user has to make sure that at least 2T of free space is available. 
+This downstream analysis was processed using the linux operating system on the High Performance Computing cluster (CSF) at the University of Manchester. The user has to make sure that at least 2T of free disk space is available. 
 
 ### References
 1. J Hensman, P Papastamoulis, P Glaus, A Honkela, M Rattray (2014). [Fast and accurate approximate inference of transcript expression from RNA-seq data](http://arxiv.org/abs/1412.5995). arXiv preprint arXiv:1412.5995 
