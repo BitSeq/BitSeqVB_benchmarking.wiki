@@ -23,7 +23,7 @@ The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be als
 ### Workflow
 The main jobscript is written in the commented file `commands.sh`, consisting of the following steps:
 
-0. Choose dataset 
+0. Choose dataset (4 simulation scenarios)
 0. Generate RPK values
 0. Simulate fastq files with spanki. 
 0. Align reads with bowtie 
