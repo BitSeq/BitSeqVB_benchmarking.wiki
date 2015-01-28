@@ -17,9 +17,10 @@ The following software is required:
 * [Sailfish](http://www.cs.cmu.edu/~ckingsf/software/sailfish/) (version 0.6.3 or higher)
 
 
-The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the README file. The main jobscript is written in the commented file `commands.sh`.
+The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the README file. The main jobscript is written in the commented file `commands.sh`. 
 
-
+### Note
+This downstream analysis was performed under the linux operating system on the High Performance Computing (HPC) cluster (CSF) at the University of Manchester.
 
 ### References
 1. J Hensman, P Papastamoulis, P Glaus, A Honkela, M Rattray (2014). [Fast and accurate approximate inference of transcript expression from RNA-seq data](http://arxiv.org/abs/1412.5995). arXiv preprint arXiv:1412.5995 
