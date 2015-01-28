@@ -18,7 +18,27 @@ The following software is required:
 
 
 
-The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the `simulationScripts/README` file. The main jobscript is written in the commented file `commands.sh`. 
+The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the `simulationScripts/README` file.  
+
+### Workflow
+The main jobscript is written in the commented file `commands.sh`, consisting of the following steps:
+
+0. Choose dataset 
+0. Generate RPK values
+0. Simulate fastq files with spanki. 
+0. Align reads with bowtie 
+0. Align reads with tophat 
+0. BitSeqMCMC 
+0. BitSeqVB 
+0. Casper 
+0. Cufflinks 
+0. RSEM 
+0. Sailfish 
+0. Tigar2 
+0. eXpress 
+0. Produce graphs 
+
+For a reasonable computing time the user should split the jobscript into parallel scripts, see the details in file`commands.sh`.
 
 ### Warning: big data files will be generated
 This downstream analysis was processed using the linux operating system on the High Performance Computing cluster (CSF) at the University of Manchester. The user has to make sure that at least 2.5T of free disk space is available. 
