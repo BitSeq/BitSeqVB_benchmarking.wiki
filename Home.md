@@ -18,10 +18,10 @@ The following software is required:
 
 
 
-The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the `simulationScripts/README` file.  
+The [gcc compiler](https://gcc.gnu.org/) (4.8.2 release or higher) should be also available in your machine. 
 
 ### Workflow
-The main jobscript is written in the commented file `commands.sh`, consisting of the following steps:
+This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the `simulationScripts/README` file. The main jobscript is written in the commented file `commands.sh`, consisting of the following steps:
 
 0. Choose dataset (4 simulation scenarios)
 0. Generate RPK values
