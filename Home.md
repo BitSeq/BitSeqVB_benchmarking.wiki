@@ -1,6 +1,6 @@
 Welcome to the BitSeqVB_benchmarking wiki!
 
-This set of script files can be used in order to replicate the simulation analysis presented in Section 3.1 (nference accuracy on synthetic data) of the BitSeqVB manuscript [1]. 
+This set of script files can be used in order to replicate the simulation analysis presented in Section 3.1 (inference accuracy on synthetic data) of the BitSeqVB manuscript [1]. 
 
 The following software is required:
 * [Tophat](http://ccb.jhu.edu/software/tophat/index.shtml) (version 2.0.9 or higher).
@@ -16,7 +16,7 @@ The following software is required:
 * [Tigar 2](https://github.com/nariai/tigar2)
 
 
-This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written the README file. The main jobscript is written in the commented file `commands.sh`.
+This analysis is based on the UCSC/hg19 reference annotation ([download link ~ 21GB](ftp://igenome:G3nom3s4u@ussd-ftp.illumina.com/Homo_sapiens/UCSC/hg19/Homo_sapiens_UCSC_hg19.tar.gz)). After downloading the annotation, follow the instructions written in the README file. The main jobscript is written in the commented file `commands.sh`.
 
 
 
