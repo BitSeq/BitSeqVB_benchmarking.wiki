@@ -38,7 +38,7 @@ The main jobscript is written in the commented file `commands.sh`, consisting of
 0. eXpress 
 0. Produce graphs 
 
-For a reasonable computing time the user should split the jobscript into parallel scripts, see the details in file`commands.sh`.
+For a reasonable computing time the user should split the jobscript into parallel ones according to the instructions given in file`commands.sh`.
 
 ### Warning: big data files will be generated
 This downstream analysis was processed using the linux operating system on the High Performance Computing cluster (CSF) at the University of Manchester. The user has to make sure that at least 2.5T of free disk space is available. 
