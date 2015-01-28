@@ -28,14 +28,14 @@ The main jobscript is written in the commented file `commands.sh`, consisting of
 0. Simulate fastq files with spanki. 
 0. Align reads with bowtie 
 0. Align reads with tophat 
-0. BitSeqMCMC 
-0. BitSeqVB 
-0. Casper 
-0. Cufflinks 
-0. RSEM 
-0. Sailfish 
-0. Tigar2 
-0. eXpress 
+0. Run BitSeqMCMC 
+0. Run BitSeqVB 
+0. Run Casper 
+0. Run Cufflinks 
+0. Run RSEM 
+0. Run Sailfish 
+0. Run Tigar2 
+0. Run eXpress 
 0. Produce graphs 
 
 For a reasonable computing time the user should split the jobscript into parallel ones according to the instructions given in file`commands.sh`.
